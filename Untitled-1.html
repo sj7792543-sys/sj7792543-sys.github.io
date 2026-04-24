@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inteligencia Artificial - Pros y Contras</title>
+
+<style>
+    :root {
+        --primary: #6C63FF;
+        --secondary: #00C9A7;
+        --danger: #FF5C5C;
+        --bg: #0f172a;
+        --card: #111827;
+        --text: #e5e7eb;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: var(--text);
+    }
+
+    header {
+        position: relative;
+        text-align: center;
+        color: white;
+    }
+
+    header img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        filter: brightness(60%);
+    }
+
+    header .overlay {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    header h1 {
+        font-size: 2.5em;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background: #020617;
+        padding: 15px;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: #94a3b8;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: white;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: var(--card);
+        padding: 25px;
+        margin: 20px 0;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    h2 {
+        color: var(--primary);
+    }
+
+    h3 {
+        color: var(--secondary);
+        margin-top: 10px;
+    }
+
+    p {
+        margin-top: 10px;
+        text-align: justify;
+    }
+
+    .pros {
+        border-left: 5px solid var(--secondary);
+    }
+
+    .contras {
+        border-left: 5px solid var(--danger);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px;
+        background: var(--primary);
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" alt="Inteligencia Artificial">
+    <div class="overlay">
+        <h1>Inteligencia Artificial</h1>
+        <p>Ventajas, desventajas e impacto en el mundo moderno</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#quees">¿Qué es?</a>
+    <a href="#pros">Ventajas</a>
+    <a href="#contras">Desventajas</a>
+    <a href="#impacto">Impacto</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="quees">
+        <h2>¿Qué es la Inteligencia Artificial?</h2>
+        <p>
+            La inteligencia artificial es una de las tecnologías más revolucionarias de la actualidad, ya que permite a las máquinas imitar procesos humanos como el aprendizaje, el razonamiento y la toma de decisiones. A través de algoritmos avanzados y el análisis de grandes volúmenes de datos, la IA puede identificar patrones, resolver problemas complejos y mejorar continuamente su rendimiento sin necesidad de intervención constante. Hoy en día, esta tecnología se encuentra presente en múltiples aspectos de la vida cotidiana, desde los asistentes virtuales en los teléfonos móviles hasta sistemas avanzados utilizados en la medicina, la seguridad y la industria. Su crecimiento ha generado un gran impacto en la sociedad, abriendo nuevas oportunidades pero también planteando importantes desafíos que deben ser analizados cuidadosamente.
+        </p>
+        <a class="btn" href="https://es.wikipedia.org/wiki/Inteligencia_artificial" target="_blank">Aprender más</a>
+    </div>
+
+    <div class="card pros" id="pros">
+        <h2>Ventajas de la Inteligencia Artificial</h2>
+
+        <h3>Automatización de tareas</h3>
+        <p>
+            Una de las principales ventajas de la inteligencia artificial es su capacidad para automatizar tareas repetitivas y procesos complejos que anteriormente requerían intervención humana constante. Esto permite a las empresas y organizaciones optimizar sus operaciones, reducir errores y aumentar la eficiencia en distintas áreas. Gracias a esta automatización, los trabajadores pueden enfocarse en actividades más estratégicas y creativas, lo que contribuye a mejorar la productividad general.
+        </p>
+
+        <h3>Mayor productividad</h3>
+        <p>
+            La inteligencia artificial tiene la capacidad de procesar enormes cantidades de información en muy poco tiempo, lo que facilita la toma de decisiones basadas en datos precisos. Esto es especialmente útil en sectores como el comercio, la educación y la salud, donde la rapidez y la exactitud son fundamentales para obtener buenos resultados.
+        </p>
+
+        <h3>Avances en la medicina</h3>
+        <p>
+            En el campo de la medicina, la IA ha permitido desarrollar herramientas capaces de detectar enfermedades de forma temprana, analizar imágenes médicas con gran precisión y diseñar tratamientos personalizados para los pacientes. Estos avances han contribuido significativamente a mejorar la calidad de vida y aumentar la esperanza de vida en muchas personas.
+        </p>
+
+        <a class="btn" href="https://www.ibm.com/es-es/topics/artificial-intelligence" target="_blank">Ver más</a>
+    </div>
+
+    <div class="card contras" id="contras">
+        <h2>Desventajas de la Inteligencia Artificial</h2>
+
+        <h3>Desempleo</h3>
+        <p>
+            Uno de los principales problemas asociados con la inteligencia artificial es el posible desplazamiento laboral, ya que muchas tareas que antes realizaban las personas ahora pueden ser automatizadas por máquinas. Esto puede afectar especialmente a trabajadores en sectores industriales o administrativos, generando incertidumbre sobre el futuro del empleo.
+        </p>
+
+        <h3>Problemas éticos</h3>
+        <p>
+            La inteligencia artificial no posee valores morales propios, lo que puede generar decisiones incorrectas o injustas si no se programa adecuadamente. Este aspecto ha generado un debate importante sobre la necesidad de establecer normas y regulaciones que garanticen un uso responsable de esta tecnología.
+        </p>
+
+        <h3>Dependencia tecnológica</h3>
+        <p>
+            El uso excesivo de la IA puede hacer que las personas dependan demasiado de la tecnología para resolver problemas, lo que podría afectar su capacidad de análisis y pensamiento crítico a largo plazo.
+        </p>
+
+        <a class="btn" href="https://www.bbc.com/mundo/noticias-37631834" target="_blank">Ver más</a>
+    </div>
+
+    <div class="card" id="impacto">
+        <h2>Impacto en la sociedad</h2>
+        <p>
+            La inteligencia artificial está transformando profundamente la sociedad moderna, influyendo en la economía, la educación, la salud y la vida cotidiana de las personas. Si bien ofrece grandes beneficios, también plantea retos importantes relacionados con la ética, la privacidad y la equidad social. Por ello, es fundamental que su desarrollo esté acompañado de una adecuada regulación y de una educación tecnológica que permita a las personas adaptarse a los cambios que esta tecnología genera.
+        </p>
+        <a class="btn" href="https://www.unesco.org/es/artificial-intelligence" target="_blank">Más información</a>
+        <p>hecho por Jimenez, Caleb, Mazuera, Sara ortiz, Santofimio y Roa
+    </div>
+
+</div>
+
+<footer>
+    <p>Proyecto escolar - Inteligencia Artificial 2026</p>
+</footer>
+
+</body>
+</html>
